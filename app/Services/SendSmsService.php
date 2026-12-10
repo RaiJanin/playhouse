@@ -37,8 +37,12 @@ class SendSmsService
 
     private static function makeUrl($u, $pwd, $des, $msg, $t, $s_id)
     {
-        $url = config('services.isms.api');
-        $url .= "?un=$u&pwd=$pwd&dstno=$des&msg=$msg&type=$t&sendid=$s_id&agreedterm=YES";
+        $acct = 42;
+        $url = config('services.isms.api'); //'https://sms.bestdaycrm.com/apisms/send/'
+        $url .= "?mobile=$des&msg=$msg&sid=$s_id&acctid=$acct";
+
+        //$url = config('services.isms.api');  //https://www.isms.com.my/isms_send.php
+        //$url .= "?un=$u&pwd=$pwd&dstno=$des&msg=$msg&type=$t&sendid=$s_id&agreedterm=YES";
 
         return $url;
     }

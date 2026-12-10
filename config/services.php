@@ -42,10 +42,10 @@ return [
     ],
 
     'isms' => [
-        'api' => env('ISMS_API_URL', 'https://www.isms.com.my/isms_send.php'),
-        'user' => env('ISMS_USERNAME'),
-        'sender_id' => env('ISMS_SENDER_ID'),
-        'password' => env('ISMS_PASSWORD'),
+        'api' => env('ISMS_API_URL', 'https://sms.bestdaycrm.com/apisms/send/'), //env('ISMS_API_URL', 'https://www.isms.com.my/isms_send.php'),
+        'user' => env('ISMS_USERNAME'),  // nlendio
+        'sender_id' => env('ISMS_SENDER_ID'),// "JDEN SMS"
+        'password' => env('ISMS_PASSWORD'), // noister123$
         'type' => env('ISMS_TYPE', 1)
     ]
 
